@@ -1,4 +1,4 @@
-cfrom api.uca_views import (
+from api.uca_views import (
     UCAListView,
     UCAGetView,
     UCAAddView,
